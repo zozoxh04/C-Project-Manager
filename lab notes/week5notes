@@ -1,0 +1,70 @@
+$ cd ~
+changes the directory
+$ cd portfolio
+- changes directory to portfolio
+$ git switch master
+- swithces to master branch
+$ git merge greeting
+- merges greeting file with portfolio
+$ git merge vectors
+- merges vectors file with portfolio
+$ git merge framework
+- merges framework file with portfolio
+$ git branch baseconversion
+- git branch baseconversion is a pointer
+$ git switch baseconversion
+- git switch baseconversion switches branches to base conversion
+$ mkdir week5 ; cd week5
+- creates a week 5 directory and switches to it
+$ make -f ../week4/framework/Makefile feature NAME=dec2bin
+- creates a file called dec2bin
+$ cd dec2bin
+- changes directory to dec2bin
+A file called dec2bin_tests:
+-it creates content which shows the actual conversion of specific binarys to decimal
+A file called conv.h:
+Takes a character value in and an integer and a character out
+A file called conv.c:
+-it converts a string from base 10 to another base <=10 and >1 (!)
+$ gcc src/conv.c -o lib/conv.o -c
+$ ar rv lib/libconv.a lib/conv.o
+compiles the code created in the files
+$ gcc src/dec2bin.c -o bin/dec2bin -Isrc -lconv -Llib
+- compiles code in file dec2bin.c
+$ ~/portfolio/week4/framework/test_output/src/test_outputs
+test/dec2bin_tests
+- checks the binary of dec2bin_tests (its correct)
+$ cd ~
+- changes directory
+$ git switch master
+- switches to master branch
+$ git merge baseconversion
+- merges baseconversion
+$ mkdir docs
+- created a directory called docs
+$ doxygen -g
+- created report using oxygen
+$ git add Doxyfile
+- adds a doxyfile which has the name Project Name and other constants.
+creating a file called “submission_answers.md”
+nano _FrontPage.md
+- created a markdown file called _FrontPage.md
+$ git add submission_answers.md
+$ git add _FrontPage.md
+- adds the two files into github
+$ git commit -m “added configured Doxyfile, answers and frontpage”
+- commits file with comment written 
+$ git push
+- pushes to a remote repository.
+$ doxygen
+- it is called so it updates everything to the doxygen file
+$ cd docs/latex
+- changes the directory to docs/latex
+$ make
+- exectues the Makefile. has commands that maintain projects 
+$ git add refman.pdf
+- adds reman file in pdf format 
+$ git commit -m “adding documentation
+- commits with the comment
+$ git push
+- pushes to a remote repository.

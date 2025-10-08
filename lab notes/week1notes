@@ -1,0 +1,49 @@
+mkdir -p $HOME/portfolio/week1 ; cd $HOME/portfolio/week1
+cd ~
+-creates a directory to where you want to create a folder
+rm -r portfolio
+deletes portfolio folder
+mkdir -p $HOME/portfolio/week1 & cd $HOME/portfolio/week1
+cd ~
+-no such file or directionary
+rm -r portfolio
+mkdir -p $HOME/portfolio/week1 && cd $HOME/portfolio/week1
+-it is a command line that deletes/removes directory
+echo "Hello World"
+echo Hello, World
+-it prints Hello World
+echo Hello, world; Foo bar
+-Error because "Foo" is not a command word. It doesnt work because it doesnt have a print statement on the second line.
+echo "line one";echo "line two"
+-Prints out two statements on seperate lines because it has echo as a command statement even after the semi-colen.
+echo "Hello, world" > readme
+cat readme
+-cat means concatenate(reads outthe variable). using ">" stores in the variable.
+example="Hello, World"
+echo $example
+-example is a variable (no spaces between data). echo gets the variable. "$" executes the command.
+echo "$example"
+- executes the variable.
+echo "Please enter your name."; read example
+- stores the name into the variable 'example'.
+three=1+1+1;echo $three
+- (it doesn't solve the equation) it outputs "three" which is written into the variable.
+bc
+- basic calculator
+echo 1+1+1 | bc
+- calculates and outputs 3
+let three=1+1+1;echo $three
+- does the addition and stores it in variable which can output the calculation
+cal
+/bin/cal
+- outputs the date (dd/mm/yyyy)
+echo "The date is $(date)"
+- substitues the date within the sentence
+seq 0 9
+- diplays numbers from 0-9.
+seq 0 9 | wc -l
+-prints 10 because that is the word count (wc)
+for I in $(seq 1 9) ; do echo $I ; done
+-prints out numbers between 1 - 9 for loop
+(echo -n 0 ; for I in $(seq 1 9) ; do echo -n +$I ; done ; echo) | bc
+-adds numbers between 1 - 9.

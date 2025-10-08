@@ -1,0 +1,71 @@
+cd ~
+- changes file directory
+git init portfolio
+- sets the git library (after installing)
+cd portfolio
+- sets directory to portfolio
+ls -al
+- displays files 
+git status
+- displays that there is nothing to commit (your status)
+echo hello > .gitignore
+- prints "hello" into ".gitignore"
+git add -A
+git status
+- adds all files athen displays the status of the files
+git config --global user.email “<student_email>”
+git config --global user.name “<student_name>”
+- stores my username and email into the global variable
+git commit -m “first commit, adding week 1 content”
+- commiting the file as well as commenting on the commit
+git push
+- uploaded local repository content to a remote repository
+git remote add origin https://csgitlab.reading.ac.uk/uu014937/Project.git
+git push -- set-upstream origin master
+- sets origin as the link added, then pushed the link
+echo "# CS1PC20" > readme.md
+- printed "# CS1PC20" into readme file.
+git add readme.md
+- readme markdown file
+git commit -m "added readme file"
+- commits the file with the comment "added readme file"
+git push
+- creates readme.md file
+git config --global credential.helper cache
+- Caches credentials in memory for future Git programs
+git branch week2
+- changes directory to week2
+git checkout week2
+- shows content in week2 branch
+mkdir week2
+- creates file called week2
+echo "# Week 2 exercise observations" > week2/report.md
+-I predict it will echo that line near week2 as a git commit
+- created markdone file where it echos "# Week 2 exercise observations"
+git status
+- displays state of branch and all the files in week2
+git add week2
+- creates file called week2
+git commit -m "added week 2 folder and report.md"
+git push
+-I predict that a pointer to a snapshot of your changes on week 2 and the directionally changes to week 2
+- commits file and pushes it into gitlab
+git checkout master
+- checks content in master branch.
+ls -al
+- displays list of all data in that folder
+git merge week2
+- merges the commits into one
+ls -al
+- displays list of the changes on the week2 branch.
+rm -r week2
+rm -r week1
+- removes the non-directory type files specified
+git stash
+git stash drop
+- Stash created with git stash or git stash save is saved to stash , can be deleted with git stash drop 
+cp -r portfolio portfolio_backup
+rm -rf portfolio
+- Removes portfolio and copies portfolio_backup
+git clone https://csgitlab.reading.ac.uk/uu014937/Project.git portfolio
+-clones all work done

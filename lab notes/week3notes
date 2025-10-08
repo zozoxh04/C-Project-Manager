@@ -1,0 +1,101 @@
+cd ~
+- changes directory
+cd portfolio
+- changes directory to portfolio
+mkdir week3
+- creates directory called week3
+git branch greeting
+git switch greeting
+- creates branch then switches to that branch
+
+#include <stdio.h>
+int greet(void)	 	{
+printf("Hello world!\n");
+return 0;
+}
+-Imports a standard library and creates function called greet which uses integer
+
+gcc -Wall -pedantic -c greeting.c -o greeting.o
+
+displays the warning & pedantic creates them as errors throughout the code previously
+
+Nano test_result.c
+- creates and opens file called test_result.c
+
+#include <assert.h>
+#include "greeting.h"
+int main(void) 		{
+assert(0==greet());
+return 0;
+}
+
+- opens library called assert.h and a file greeting. It uses a function.
+echo greeting.o >> ~/portfolio/.gitignore
+echo libgreet.a >> ~/portfolio/.gitignore
+- creates folders called greeting and libgreet.
+ar rv libgreet.a greeting.o
+-ar creates, modifies and extracts files from archives
+gcc test_result.c -o test1 -L. -lgreet -I.
+- Compiler collects all the lines to run through the file
+./test1
+- prints Hello world!
+git add -A
+- adds new files to local git repository
+git commit -m “greeting library and greeting test program”
+- moves files from the staging area to a commit
+git push
+- Uploads local repository file to a remote repository.
+cd ~/portfolio/week3
+git switch master
+git branch vectors
+git switch vectors
+mkdir vectors
+cd vectors
+- created week3 folder in portfolio then switched branches into vectors
+nano vector.h
+- creates file called vector.h , initialises to add vectors.
+nano test_vector_add.c
+- creates simple test framework for vector library where it will take inputs to the vector arithmetics.
+nano vector.c
+creates a filec alled vector.c , adds elements of x to corresponding element of y, storing answer in z
+gcc -Wall -pedantic -c vector.c -o vector.o
+ar rv libvector.a vector.o
+gcc test_vector_add.c -o test_vector_add1 -L. -lvector -I.
+./test_vector_add1
+git add -A
+git commit -m “code to add two vectors of fixed size”
+git push
+-compiles to a library to be understood. compiler collects all lines to go through file. "git add -A" stages the changes of the files (different or removed) (staeges changes to already tracked files). then commits the file with the comment. then pushes the local repository content to the remote repository
+nano vector.h
+int add_vectors(int x[], int y[], int z[]);
+int dot_product(int x[], int y[]);
+- Passes integers for x, y and z which can be used for addition and multiplication.
+
+editing file vector.c
+Int add_vectors (int x[], int y[], int z[])	{
+for (int i=0;i<STZ;i++)
+z[i]=x[i]+y[i];
+return 0;
+}
+Int dot_product(int x[], int y[])	{
+int res = 0;
+for (int I=0; I<STZ;i++)
+res=res + x[I]*y[I];
+return res;
+}
+
+- Edited file vector.h , creates a code that sums 3 variables and the product of 2 variable
+
+nano test_vector_dot_product.c
+#include <assert.h>
+#include "vector.h"
+int main(void) 		{
+int xvec[SIZ]={1,2,3};
+int yvec[SIZ]={5,0,2};
+int result;
+result=dot_product(xvec,yvec);
+assert(11==result);
+return 0;
+}
+
+-creates product with two elements, also links the file to the code in file vector.h. (maybe)takes xvec and yvec as inputs to be used on the arithmetic routines

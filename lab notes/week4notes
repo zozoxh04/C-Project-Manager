@@ -1,0 +1,45 @@
+$ cd portfolio
+- changes the portfolio directory
+git switch master
+-changes to master branch
+$ mkdir -p week4/framework
+- created a directory for week4 which includes the directory framework within it
+$ cd week4/framework
+- changed to directory week4/framework
+$ git branch framework
+- created a branch called framework
+$ git switch framework
+- switches to framework branch
+nano Makefile
+- created a textile called Makefile
+$ cat -vTE Makefile
+- reads data and outputs contents of the Makefile
+$ make feature NAME=test_output
+- takes name variable and inputs it in the Makefile textile
+$ ls -al test_output
+- displays content in the feature test_output
+$ git add Makefile
+- adds the file created
+$ git commit -m "Setting up Makefile to create feature folders"
+- inouts comments with the new file that was created and added.
+$ git push
+- pushes to local repository
+$ cd test_output; cd src
+- changes directory
+nano test_outputs.c
+- created a text file called test_outputs.c, has 4 libraries in the code. It tests standard outputs and checks if they meet the expected values
+$ gcc -Wall -pedantic test_outputs.c -o test_outputs
+- compiles the code in test_outputs.c
+$ ./test_outputs file_does_not_exist
+- checks for existence of file, if it doesnt exist then a warning is given
+$ ./test_outputs 
+- gives an error because “ ./ “ calls a command but test_outputs isn't a command
+nano op_test 
+- created a text file called op_test 
+$ ./test_outputs op_test
+$ git add test_outputs.c
+$ git add op_test
+$ git commit -m "test framework and sample test suite"
+- compiles the text file called op_test. also comments on the commit
+$ git push
+- pushes to the remote repository.
